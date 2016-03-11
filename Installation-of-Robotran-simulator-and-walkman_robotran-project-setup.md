@@ -10,5 +10,6 @@ To make sure this directory is generated, on Robotran, click Tools->Install Exam
 
 # Get the walkman_robotran sources
 Run the commands
+
     cd ~/Documents/MBProjects
     git clone git@gitlab.robotran.be:walkman/walkman_robotran.git
