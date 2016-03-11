@@ -1,5 +1,8 @@
 Welcome to the walkman_wiki wiki!
 
+# Needed packages
+Follow the instructions in https://gitlab.robotran.be/walkman/walkman_robotran/tree/master/StandaloneC to install all the required packages to compile on your machine.
+
 # Install Robotran
 Go to http://www.robotran.be/download and download the latest version of the Robotran simulator.
 
@@ -14,4 +17,11 @@ Run the commands
     cd ~/Documents/MBProjects
     git clone git@gitlab.robotran.be:walkman/walkman_robotran.git
 
-# From MATLAB
+# Use in MATLAB/Simulink
+After installing Robotran, a MATLAB restart is necessary.
+
+    >> cd MBProjects/walkman_robotran/workR/Simulink
+    >> compile_c_files
+
+
+
