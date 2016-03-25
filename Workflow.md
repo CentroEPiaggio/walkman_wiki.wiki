@@ -1,6 +1,7 @@
 ## Create your branch
 Once you installed and cloned the walkman_robotran project on your computer, the first thing to do is to create a **branch** where you are going to **committ** your work.
 Command line examples:
+
 1. To create the branch:
     git checkout -b my_project
 2. Do some work on some files. When ready, commit your changes.
