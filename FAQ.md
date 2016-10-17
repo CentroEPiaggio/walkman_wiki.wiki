@@ -1,6 +1,6 @@
 ### **“Error evaluating ‘StopFcn’ callback of SubSystem block (mask) ‘dirdyna_walkman_robotran/To MBS anim file’. Undefined function or variable ‘model_name’.”**
 
-Before starting the simulation you have to run the script **init.m**. otherwise you can fix the error writing 
+Before starting the Simulink simulation you have to run the script **init.m**. otherwise you can fix the error writing 
 
 `model_name= 'dirdyna_walkman_robotran'`
 
