@@ -2,7 +2,7 @@
 
 Before starting the simulation you have to run the script **init.m**. otherwise you can fix the error writing 
 
-`model_name= ‘dirdyna_walkman_robotran’`
+`model_name= 'dirdyna_walkman_robotran'`
 
 in the command window.
 
@@ -10,4 +10,4 @@ in the command window.
 
 ### **How to visualize the 3D animation with robotran.**
 
-Open the file **walkman_robotran/dataR/walkman_robotran.mbs** with Robotran. Then click on “Animate 3D model” and open the file **simdir.anim**.
+Open the file **walkman_robotran/dataR/walkman_robotran.mbs** with Robotran. Then click on “Animate 3D model” and open the file **walkman_robotran/animationR/simdir.anim**.
