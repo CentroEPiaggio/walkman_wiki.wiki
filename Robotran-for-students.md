@@ -50,7 +50,7 @@ sudo apt-get install git
 * _sudo apt-get install icedtea-netx_
 
 # Install Robotran
-Go to http://www.robotran.be/download and download the latest version of the Robotran simulator.
+Go to http://www.robotran.be/download and download the latest version of the Robotran simulator. Quick link: http://www.robotran.be/downloads/Robotran.jnlp
 
 Set the MBProjects path, from here one named $MBPROJECTS_PATH. By default it should be
 $MBPROJECTS_PATH=~/Documents/MBProjects
