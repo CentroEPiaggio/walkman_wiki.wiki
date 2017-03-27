@@ -13,9 +13,7 @@ Install git. Open a terminal and run
 sudo apt-get install git
 ```
 
-Follow the instructions in https://gitlab.robotran.be/walkman/coman_robotran/tree/master/StandaloneC to install all the required packages to compile on your machine.
-
-# Step by step: Installation on a Ubuntu Machine (Quick & Dirty)
+# Step by step: Installation on a Ubuntu Machine
 
 ### Install CMake ###
 
