@@ -63,7 +63,7 @@ To make sure this directory is generated, on Robotran, click Tools->Install Exam
 Run the commands
 
     cd ~/Documents/MBProjects
-    git clone https://github.com/CentroEPiaggio/walkman_robotran.git
+    git clone https://gitlab.robotran.be/walkman/walkman_robotran.git
 
 # Compile StandaloneC version
 Run
