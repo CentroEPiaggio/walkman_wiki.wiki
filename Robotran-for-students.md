@@ -99,7 +99,7 @@ if the installation was ok.
 Then, to compile the files needed to simulate the humanoid robot, run the following commands from the MATLAB command prompt
 
 ```
-    >> cd MBProjects/walkman_robotran/workR/Simulink
+    >> cd ~/Documents/MBProjects/walkman_robotran/workR/Simulink
     >> compile_c_files
 ```
 
