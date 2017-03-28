@@ -9,7 +9,7 @@ You can download it from [Mathworks website](https://it.mathworks.com/downloads/
 
 During MATLAB installation, remember to create symbolic links for the executables as in the figure.
 
-[matlab symlink](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/matlab_symlink.png)
+[matlab symlink](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/matlab_symlink.png?raw=true)
 
 # Needed packages
 Install git. Open a terminal and run
