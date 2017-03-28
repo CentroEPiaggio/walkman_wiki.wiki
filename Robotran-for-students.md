@@ -54,8 +54,7 @@ sudo apt-get install git
 # Install Robotran
 Go to http://www.robotran.be/download and download the latest version of the Robotran simulator. Quick link: http://www.robotran.be/downloads/Robotran.jnlp
 
-Oper Robotran.jnlp with IcedTea:
-IMAGE
+Oper Robotran.jnlp [with IcedTea](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/robotran_icedtea.png).
 
 Set the MBProjects path, from here one named $MBPROJECTS_PATH. By default it should be
 $MBPROJECTS_PATH=~/Documents/MBProjects
