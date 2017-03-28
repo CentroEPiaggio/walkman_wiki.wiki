@@ -7,9 +7,7 @@ Ubuntu 14.04
 MATLAB R2014a is required. Other versions are not guaranteed to work.
 You can download it from [Mathworks website](https://it.mathworks.com/downloads/) by clicking on the link _Click here to download any MathWorks release_ and using your UNIPI student credentials.
 
-During MATLAB installation, remember to create symbolic links for the executables as in the figure.
-
-![matlab symlink](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/matlab_symlink.png)
+During MATLAB installation, remember to create symbolic links for the executables as in [this figure](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/matlab_symlink.png).
 
 # Needed packages
 Install git. Open a terminal and run
