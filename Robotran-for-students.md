@@ -5,7 +5,11 @@ Ubuntu 14.04
 
 # MATLAB VERSION
 MATLAB R2014a is required. Other versions are not guaranteed to work.
-You can download it from UNIPI SID website with a valid UNIPI email address.
+You can download it from [Mathworks website](https://it.mathworks.com/downloads/) by clicking on the link _Click here to download any MathWorks release_ and using your UNIPI student credentials.
+
+During MATLAB installation, remember to create symbolic links for the executables as in the figure.
+
+![matlab symlink](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/matlab_symlink.png)
 
 # Needed packages
 Install git. Open a terminal and run
@@ -83,14 +87,14 @@ and you should see the robot standing.
 
 # Use in MATLAB/Simulink
 After installing Robotran, a MATLAB restart is necessary.
-When MATLAB starts, you should see the lines
+When MATLAB starts, you should see the following lines at the MATLAB command prompt
 
 ```
 MBSpath added to Matlab path
 >>
 ```
 if the installation was ok.
-Then, to compile the files needed to simulate the humanoid robot, run the following commands
+Then, to compile the files needed to simulate the humanoid robot, run the following commands from the MATLAB command prompt
 
 ```
     >> cd MBProjects/walkman_robotran/workR/Simulink
