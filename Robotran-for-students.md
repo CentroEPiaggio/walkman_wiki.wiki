@@ -80,22 +80,6 @@ Run the commands
     git clone https://github.com/CentroEPiaggio/walkman_robotran_edu_2017.git
     mv walkman_robotran_edu_2017 walkman_robotran
 
-
-# Compile StandaloneC version (optional)
-Run
-
-    cd ~/Documents/MBProjects/walkman_robotran/StandaloneC/
-    mkdir build
-    cd build
-    cmake ..
-    make
-    
-When building is complete, run
-
-    ./Exec
-
-and you should see the robot standing.
-
 # Use in MATLAB/Simulink
 After installing Robotran, a MATLAB restart is necessary.
 When MATLAB starts, you should see the following lines at the MATLAB command prompt
