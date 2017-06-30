@@ -16,3 +16,10 @@ then you
 add something like "if(ixF == YOUR_NEW_F_ID)  {SWr[3] = 30;}" to add a constant force in the Z direction.
 *  Run the executable as "Gen_mds_user user_all_id"
 adapt the file walkman_robotran/StandaloneC/src/project/user_files/user_ExtForces. Just before the end you can 
+
+```
+cd ~/Documents/MBProjects/walkman_robotran/StandaloneC/build/src/other/user_models
+./Gen_mds_user user_all_id
+```
+
+7. Now you can edit the code to generate your external force. E.g., to apply a constant force in the Z direction, add the following lines to 
