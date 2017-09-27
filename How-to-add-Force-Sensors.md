@@ -28,7 +28,7 @@ cd ~/Documents/MBProjects/walkman_robotran/StandaloneC/
 mkdir build
 cd build
 cmake .. -DFLAG_GENERATE_VARSTATE=OFF
-make
+make Gen_mds_user
 ```
 then you 
 add something like "if(ixF == YOUR_NEW_F_ID)  {SWr[3] = 30;}" to add a constant force in the Z direction.
