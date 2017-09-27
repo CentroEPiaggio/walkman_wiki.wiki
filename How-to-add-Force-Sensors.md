@@ -1,5 +1,20 @@
 In this page we show you how to apply an external force sensor to your WALKMAN model (i.e., to apply an external wrench). In this example, an external force sensor on the waist will be added.
 
+# Preliminaries
+
+Make sure you compiled the mbsysc package. This can be done with the following commands:
+
+```
+cd ~/.robotran/mbsysc/MBsysC/
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+```
+
+# Modifying the MBS file
+
 1. Open MBSysPad and add a F sensor in the point you want.
 2. An F appears on the point you clicked. Click on it and edit its properties as desired. Rename it as you like, for instance RHand_force, see the image.
 
