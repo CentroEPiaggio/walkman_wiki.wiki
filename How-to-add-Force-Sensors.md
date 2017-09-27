@@ -27,7 +27,7 @@ To dot this, run the following commands
 cd ~/Documents/MBProjects/walkman_robotran/StandaloneC/
 mkdir build
 cd build
-cmake ..
+cmake .. -DFLAG_GENERATE_VARSTATE=OFF
 make
 ```
 then you 
