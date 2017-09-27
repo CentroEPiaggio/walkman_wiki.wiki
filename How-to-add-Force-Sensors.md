@@ -20,7 +20,7 @@ sudo make install
 
 ![image](https://github.com/CentroEPiaggio/walkman_wiki/blob/master/img/image_force_sens.png)
 
-3. Generate the corresponding symbolic equations, specifying "Simulink" as language. This generates a new symbolic routine for the ext_forces.
+3. Generate the corresponding symbolic equations, specifying "Simulink" as language. This generates a new symbolic routine for the ext_forces. If you need C specific user files, also run `Tools->Generate Specific User Files->All`.
 4. Generate the new list of id (you should see new id's for the new Force sensors).
 To dot this, run the following commands
 ```
