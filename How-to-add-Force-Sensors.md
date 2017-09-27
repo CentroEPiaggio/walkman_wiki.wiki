@@ -1,7 +1,7 @@
 In this page we show you how to apply an external force sensor to your WALKMAN model (i.e., to apply an external wrench). In this example, an external force sensor on the waist will be added.
 
 1. Open MBSysPad and add a F sensor in the point you want.
-2. An F appears on the point you clicked. Click on it and edit its properties as desired. Rename it as you like, for instance RHand_force, see ![image](image_force_sens.png).
+2. An F appears on the point you clicked. Click on it and edit its properties as desired. Rename it as you like, for instance RHand_force, see ![image](https://github.com/CentroEPiaggio/walkman_wiki/blob/master/img/image_force_sens.png).
 
 3. Generate the corresponding symbolic equations, specifying "Simulink" as language. This generates a new symbolic routine for the ext_forces.
 4. Generate the new list of id (you should see new id's for the new Force sensors).
