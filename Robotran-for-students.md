@@ -77,8 +77,7 @@ To make sure this directory is generated, on Robotran, click Tools->Install Exam
 Run the commands
 
     cd ~/Documents/MBProjects
-    git clone https://github.com/CentroEPiaggio/walkman_robotran_edu_2017.git
-    mv walkman_robotran_edu_2017 walkman_robotran
+    git clone https://github.com/CentroEPiaggio/walkman_robotran_edu_2017.git walkman_robotran
 
 # Use in MATLAB/Simulink
 After installing Robotran, a MATLAB restart is necessary.
