@@ -1,7 +1,7 @@
 Welcome to the walkman_wiki wiki!
 
 # OS
-Ubuntu 14.04
+Linux Ubuntu 14.04 or 16.04.
 
 # MATLAB VERSION
 MATLAB R2014a is required. Other versions are not guaranteed to work.
