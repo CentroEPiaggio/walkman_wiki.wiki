@@ -17,4 +17,4 @@ Register a free account on github. Send an email to d.caporale@centropiaggio.uni
 subject: walkman_wiki access
 text: your_github_username
 ```
-You should receive an email once you have been given access to the wiki.
+You should receive an email once you have been given access to the wiki. Make modifications **ONLY** in the **Robotran for students** page.
