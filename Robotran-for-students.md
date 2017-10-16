@@ -44,7 +44,7 @@ sudo apt-get install git
 
 ### Install GSL: numerical library ###
 
-* _sudo apt-get install libgsl0ldbl_
+* _sudo apt-get install libgsl0ldbl_ (NOTE: if your OS is Ubuntu 16.04, this library may not be available. If so, you can write "_sudo apt-get install libgsl2 libgsl2:i386_")
 * _sudo apt-get install libgsl0-dev_
 
 ### Install SDL 2.0: Graphs and interactions with the simulator (in real-time) ###
@@ -53,7 +53,7 @@ sudo apt-get install git
 
 ### Install Open JDK: Java for the real-time visualization ###
 
-* _sudo apt-get install openjdk-7-jdk_
+* _sudo apt-get install openjdk-7-jdk_ (NOTE: if your OS is Ubuntu 16.04, this Java version may not be available. If so, you can write "_sudo apt-get install openjdk-8-jdk_")
 
 ### Install Java 3d 
 
