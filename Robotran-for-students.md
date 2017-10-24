@@ -1,83 +1,132 @@
 Welcome to the walkman_wiki wiki!
 
-# OS
-Linux Ubuntu 14.04 or 16.04.
+# Prerequisites
 
-# MATLAB VERSION
-MATLAB R2014a is required. Other versions are not guaranteed to work.
+## OS
+Linux Ubuntu 14.04 or 16.04. NOT supported 17.04 and 17.10 (something in that kernel makes Simulink crash).
+
+## MATLAB VERSION
+MATLAB R2014a is required (MATLAB R2017b has been broadly tested and seems to work too). Other versions are not guaranteed to work.
 You can download it from [Mathworks website](https://it.mathworks.com/downloads/) by clicking on the link _Click here to download any MathWorks release_ and using your UNIPI student credentials.
 
 Open a terminal and run
-```
+```sh
 cd ~/Downloads
 unzip matlab_R2014a_glnxa64.zip
 sudo sh ./install
 ```
 
-During MATLAB installation, remember to create symbolic links for the executables as in [this figure](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/matlab_symlink.png).
+During MATLAB installation, remember to create symbolic links for the executables as in this figure:
+
+![enable_matlab_symbolic_links](https://raw.githubusercontent.com/CentroEPiaggio/walkman_wiki/master/img/matlab_symlink.png)
+
 
 After the installation, open a terminal and run the command
-```
+```sh
 matlab
 ```
+to check that everything went well.
 
-# Needed packages
-Install git. Open a terminal and run
-```
+## Git
+You need git to pull walkman source. If you don't have it, opena a terminal and run:
+```sh
 sudo apt-get install git
 ```
 
-# Step by step: Installation on a Ubuntu Machine
+# Installation on a Ubuntu Machine
+
+Quick tip: if you want to try to install all required packages at once, try to run:
+```sh
+sudo apt-get install cmake g++ libxml2-dev libgsl0ldbl libgsl0-dev libsdl2-ttf-dev openjdk-7-jdk libjava3d-jni icedtea-netx
+```
+If everything runs without errors, you can jump directly to [_Install Robotran_ section](#install-robotran), otherwise run through the step-by-step guide.
+
+## Step-by-step
 
 ### Install CMake ###
 
-* _sudo apt-get install cmake_
-* _sudo apt-get install cmake-curses-gui_ (if you prefer the gui interface)
+```sh
+sudo apt-get install cmake
+```
+
+or, if you prefer the gui interface:
+
+```sh
+sudo apt-get install cmake-curses-gui
+```
 
 ### Install a Compiler ###
 
-* _sudo apt-get install g++_
+```sh
+sudo apt-get install g++
+```
 
 ### Install Libxml: read the xml files ###
 
-* _sudo apt-get install libxml2-dev_
+```sh
+sudo apt-get install libxml2-dev
+```
 
 ### Install GSL: numerical library ###
 
-* _sudo apt-get install libgsl0ldbl_ (NOTE: if your OS is Ubuntu 16.04, this library may not be available. If so, you can write "_sudo apt-get install libgsl2 libgsl2:i386_")
-* _sudo apt-get install libgsl0-dev_
+```sh
+sudo apt-get install libgsl0ldbl libgsl0-dev
+```
+
+NOTE: if your OS is Ubuntu 16.04, `libgsl0ldbl` may not be available. If so, you can write:
+
+```sh
+sudo apt-get install libgsl2 libgsl2:i386
+```
 
 ### Install SDL 2.0: Graphs and interactions with the simulator (in real-time) ###
 
-* _sudo apt-get install libsdl2-ttf-dev_
+```sh
+sudo apt-get install libsdl2-ttf-dev
+```
 
 ### Install Open JDK: Java for the real-time visualization ###
 
-* _sudo apt-get install openjdk-7-jdk_ (NOTE: if your OS is Ubuntu 16.04, this Java version may not be available. If so, you can write "_sudo apt-get install openjdk-8-jdk_")
+```sh
+sudo apt-get install openjdk-7-jdk
+```
 
-### Install Java 3d 
+NOTE: if your OS is Ubuntu 16.04, `openjdk-7-jdk` may not be available. If so, you can write:
 
-* _sudo apt-get install libjava3d-jni_
+```sh
+sudo apt-get install openjdk-8-jdk
+```
+
+### Install Java 3d
+
+```sh
+sudo apt-get install libjava3d-jni
+```
 
 ### Install IcedTea
 
-* _sudo apt-get install icedtea-netx_
+```sh
+sudo apt-get install icedtea-netx
+```
 
 # Install Robotran
 Go to http://www.robotran.be/download and download the latest version of the Robotran simulator. Quick link: http://www.robotran.be/downloads/Robotran.jnlp
 
-Oper Robotran.jnlp [with IcedTea](https://github.com/CentroEPiaggio/walkman_wiki/tree/master/img/robotran_icedtea.png).
+Oper Robotran.jnlp with IcedTea:
 
-Set the MBProjects path, from here one named $MBPROJECTS_PATH. By default it should be
-$MBPROJECTS_PATH=~/Documents/MBProjects
+![open_with_icedtea](https://raw.githubusercontent.com/CentroEPiaggio/walkman_wiki/master/img/robotran_icedtea.png)
+
+Set the MBProjects path, from here one named $MBPROJECTS_PATH. By default it should be $MBPROJECTS_PATH=~/Documents/MBProjects
 
 To make sure this directory is generated, on Robotran, click Tools->Install Examples.
 
 # Get the walkman_robotran sources
 Run the commands
 
-    cd ~/Documents/MBProjects
-    git clone https://github.com/CentroEPiaggio/walkman_robotran_edu_2017.git walkman_robotran
+```sh
+cd ~/Documents/MBProjects
+git clone https://github.com/CentroEPiaggio/walkman_robotran_edu_2017.git walkman_robotran
+```
 
 # Use in MATLAB/Simulink
 After installing Robotran, a MATLAB restart is necessary.
@@ -87,12 +136,14 @@ When MATLAB starts, you should see the following lines at the MATLAB command pro
 MBSpath added to Matlab path
 >>
 ```
+
 if the installation was ok.
+
 Then, to compile the files needed to simulate the humanoid robot, run the following commands from the MATLAB command prompt
 
 ```
-    >> cd ~/Documents/MBProjects/walkman_robotran/workR/Simulink
-    >> compile_c_files
+>> cd ~/Documents/MBProjects/walkman_robotran/workR/Simulink
+>> compile_c_files
 ```
 
 # Troubleshooting
